@@ -6,6 +6,7 @@
 
 | 프로젝트 | 질문 | 핵심 결과 | 결과물 |
 |---|---|---|---|
+| [민원 분야 자동 분류와 숨은 데이터 누수](https://github.com/yub-2n/minwon-intent)<br>개인 프로젝트 · 별도 저장소 | 시청 민원을 18개 분야로 자동 분류할 수 있을까? 공식 점수는 믿을 만할까? | AI Hub 공식 검증셋 누수(점수 **+15~37%p** 부풀림)를 찾아 원문 단위로 다시 채점 → RoBERTa 미세조정 Macro-F1 **0.684**, 민원 54%를 정확도 95.6%로 자동 분류 | [README·코드](https://github.com/yub-2n/minwon-intent) |
 | [약관 난이도와 보험금 분쟁 결과](projects/04_insurance-cx-terms-difficulty/)<br>보험 CX · 3인 팀 | 어떤 약관 조항부터 쉽게 고쳐 쓸까? | 분쟁의 46%가 '보험금 지급사유' 조항에 집중, 난이도와 결과의 연관은 불확실 → 해당 조항부터 시험 개선 권고 | [▶ 대시보드](https://yub-2n.github.io/ai-data-bootcamp/projects/04_insurance-cx-terms-difficulty/dashboard/) |
 | [비 한 번에 놓치는 외지인 매출](projects/05_bigcontest-climate-commerce/)<br>빅콘테스트 · 3인 팀 | 큰비가 오면 관광 상권 매출은 얼마나 줄고, 다시 돌아올까? | 30mm 호우일 춘천 외지인 결제 **−21.5%**, 5일 뒤에도 하루치의 48.3% 미회복(비 한 번에 약 7억 원, 최소 추정) → 30mm 날씨지수 보험 제안 | [보고서 PDF](projects/05_bigcontest-climate-commerce/bigcontest_final_report.pdf)·코드 |
 | [궁·능 관람객 예측과 인력 배치](projects/03_timeseries-forecast-report/)<br>시계열 · 4인 팀 | 관람객을 예측해 인력 배치 비용을 줄일 수 있을까? | Chronos-2 + 운영 정보로 인력 배치 비용 **−42.8%** (백테스트) | [보고서](projects/03_timeseries-forecast-report/timeseries_report_summary.pdf)·[발표 자료](projects/03_timeseries-forecast-report/timeseries_final_presentation.pdf) |
