@@ -8,7 +8,7 @@
 | **결과** | 할인 20% 이하 구간은 흑자, 21~30%부터 이익률이 적자로 뒤집힘. 할인 20% 초과 매출이 전체의 15.8% |
 | **제안** | **할인 상한을 20%로** 두면 회수 가능 이익(상한) $135.4K, 현재 이익의 47% |
 
-**▶ [대시보드 바로 보기](https://yub-2n.github.io/ai-data-bootcamp/%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C/superstore_discount_dashboard.html)**
+**▶ [대시보드 바로 보기](https://yub-2n.github.io/work/discount.html)**
 
 ![할인 정책 수익성 대시보드](screenshots/dashboard.png)
 

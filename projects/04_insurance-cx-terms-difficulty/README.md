@@ -9,7 +9,7 @@
 | **제안** | '보험금 지급사유' 조항부터 점검 → 쉽게 고쳐 쓰고 뜻이 같은지 확인 → 작게 시험해 효과를 잰 뒤 넓히기 |
 | **내 역할** | 데이터 수집·라벨링 담당, 규칙 vs LLM vs 사람 라벨 비교 실험, 프로젝트 규칙 문서 관리 (3인 팀) |
 
-**▶ [대시보드 바로 보기](https://yub-2n.github.io/ai-data-bootcamp/projects/04_insurance-cx-terms-difficulty/dashboard/)**
+**▶ [대시보드 바로 보기](https://yub-2n.github.io/work/insurance/)**
 
 ![약관 난이도 대시보드](dashboard/screenshots/overview.png)
 

@@ -9,7 +9,7 @@
 | **제안** | 이 세그먼트를 우선 상담 대상으로, 품목별 유치 목표 housewares **+34명**·pet_shop **+9명**, 신규 셀러 배송 SLA 교육 |
 | **내 역할** | 분석 코드 초안 반복 작성, 단계별 산출물 수정·최종 자료 수정, 분석 교차 검증, 학습 가이드 제작 (4인 팀) |
 
-**▶ [대시보드 바로 보기](https://yub-2n.github.io/ai-data-bootcamp/projects/02_olist-seller-acquisition-dashboard/step7_dashboard.html)** · [7단계 산출물 전체](https://yub-2n.github.io/ai-data-bootcamp/projects/02_olist-seller-acquisition-dashboard/)
+**▶ [대시보드 바로 보기](https://yub-2n.github.io/work/seller/step7_dashboard.html)** · [7단계 산출물 전체](https://yub-2n.github.io/work/seller/)
 
 ![셀러 유치 전략 대시보드](screenshots/dashboard.png)
 
