@@ -37,7 +37,6 @@ ai-data-bootcamp/
 ├── D001 ~ D021/     주차별 과제 노트북 (D017은 D017_ABtest/)
 ├── 대시보드/         할인 정책 수익성 진단 대시보드 (개인 과제)
 ├── amazon_task/     Amazon 판매 데이터 기반 추천 시스템 설계 (SQL)
-├── index.html       대시보드 모음 (GitHub Pages 첫 화면)
 ├── .gitignore
 └── README.md
 ```
