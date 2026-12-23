@@ -1,3 +1,5 @@
+# 기록용: 라벨 비교 실험 때 쓴 코드 그대로입니다. 당시 작업 환경의 경로와 공개하지 않은 데이터를 쓰기 때문에 이 저장소만으로는 실행되지 않습니다.
+# 결과는 같은 폴더의 결과.md에 있습니다.
 import pandas as pd, numpy as np, openpyxl
 U='/root/.claude/uploads/6f2fa44f-4c37-59bc-8577-4ae126e2027b/'
 R='/mnt/user-data/outputs/insurance-cx/relabel/'
