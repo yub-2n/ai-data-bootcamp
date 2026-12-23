@@ -1,0 +1,7 @@
+# 분석 코드(code/)용 패키지 (Python 3.10 이상)
+# Chronos-2 예측은 Colab에서 실행하며, 설치 명령은 colab/Colab_실행순서_v7.txt에 있습니다.
+pandas
+numpy
+pyarrow
+tabulate
+holidays==0.103  # 13_extend_calendar_2026.py에서만 사용

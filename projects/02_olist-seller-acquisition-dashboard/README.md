@@ -77,6 +77,8 @@
 
 HTML은 브라우저로 바로 열 수 있습니다(웹 폰트만 CDN에서 불러옴).
 
+노트북을 다시 실행하려면 데이터가 필요합니다(저장소에는 없음). Olist CSV는 노트북과 같은 `notebooks/` 폴더에, 마케팅 퍼널 CSV 2개(`olist_closed_deals_dataset.csv`, `olist_marketing_qualified_leads_dataset.csv`)는 `notebooks/funnel/`에 넣으면 됩니다.
+
 ## 사용 기술
 
 Python, Jupyter Notebook, pandas, NumPy, SciPy, scikit-learn, matplotlib, HTML/CSS/JavaScript(SVG, Chart.js)

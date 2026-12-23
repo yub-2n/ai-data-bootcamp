@@ -1,8 +1,8 @@
 # 코드 실행 순서 (v7) — `code` 폴더 안에서 `python 파일이름.py` 로 실행 (`python -I` 금지)
-필요한 것: python3, pandas, numpy, pyarrow, tabulate. (Chronos 실행만 Colab: `05b_run_chronos_colab_v7.py`, 명령은 `colab_v7/Colab_실행순서_v7.txt`)
+필요한 것: python3, pandas, numpy, pyarrow, tabulate, holidays (설치: `pip install -r ../requirements.txt`). (Chronos 실행만 Colab: `05b_run_chronos_colab_v7.py`, 명령은 `colab/Colab_실행순서_v7.txt`)
 모든 스크립트가 원점 목록을 `origins_v7.py` 한 곳에서 가져온다(78개 + 명절 4개, 검증 assert 포함).
 
-## A. 이미 실행한 것 (결과는 results_new/ 에 있음). B·C 단계도 모두 실행 완료, 재실행하려면 아래 순서
+## A. 이미 실행한 것 (결과는 results/ 에 있음. 다시 실행하면 results_new/ 에 새로 저장됨). B·C 단계도 모두 실행 완료, 재실행하려면 아래 순서
 1. `00_make_origins_v7.py` 원점 78개 검증과 원점표
 2. `15_check_readme_values.py`, `00b_validate_data_v7.py` 데이터·공변량 검증
 3. `04_baselines3_compare.py` 베이스라인 3개 → `data/baselines3_rows_v7.parquet`
