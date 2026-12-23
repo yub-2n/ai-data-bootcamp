@@ -210,9 +210,9 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);font-size:15px
         <div class="sbox ret">
           <div class="top"><div class="letter">RETENTION</div><div class="name">지속 · 판매 유지</div></div>
           <div class="body">
-            <div class="kv">첫 주문 후 3개월 유지<span class="big">54.6%</span>
+            <div class="kv">첫 주문 후 3개월 유지<span class="big">66.7%</span>
               <span class="den">분모 = 관측 확보 활성 셀러 194</span></div>
-            <div class="mrow">1개월 <b>63.4%</b>(n=287) → 2개월 <b>59.8%</b>(n=259) → 3개월 <b>54.6%</b>(n=194)<br>
+            <div class="mrow">1개월 <b>66.0%</b>(n=259) → 2개월 <b>66.0%</b>(n=194) → 3개월 <b>66.7%</b>(n=123), 관측이 끝난 셀러만<br>
               6개월 26.7%는 <b>n=30으로 인용 금지</b>(관측 절단)</div>
             <div class="mrow">초기 배송 품질이 지속성과 연결 — 첫 30일 정시율 ↔ 활동 지속일
               <b>ρ=+0.169</b>(p=2.4e-6, n=772) · 단 거래량과는 무관(ρ=+0.026)</div>
@@ -230,7 +230,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);font-size:15px
               <span class="den">품목-월 패널 737</span></div>
             <div class="mrow">셀러 수와 거래액이 <b>대략 1:1로 함께 움직인다</b><br>
               95% CI [0.677, 1.184] (품목 클러스터 SE) · 명세에 따라 0.76~1.28 · <b>β=0 기각(t=7.2)</b> = 희석 없음</div>
-            <div class="mrow">셀러당 GMV 중앙값(2018 상반기) housewares <b>365</b> · pet_shop <b>424</b><br>
+            <div class="mrow">셀러당 월평균 GMV(2018-03~08) housewares <b>365</b> · pet_shop <b>424</b><br>
               <b>회사 매출로 환산 불가</b> — 수수료율(take rate) 데이터 없음. GMV는 거래액이지 매출이 아니다</div>
             <span class="stat part">거래액까지만</span>
             <div class="hyp">연결 가설 · D-5 기각(1인당 매출은 희소성 지표 아님) · E-4 측정불가</div>
@@ -306,7 +306,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);font-size:15px
         <tr class="sec"><td colspan="6">Acquisition — 유입 · 계약</td></tr>
         <tr><td>계약률</td><td>계약 성사 수 ÷ 리드 수</td><td>P1 리드 8,000</td><td class="r">10.53%</td>
           <td><span class="pillx ok">가능</span></td><td>C-1</td></tr>
-        <tr><td>채널별 계약률</td><td>채널 내 계약 수 ÷ 채널 리드 수</td><td>P1 채널별</td><td class="r">3.0~16.3%</td>
+        <tr><td>채널별 계약률</td><td>채널 내 계약 수 ÷ 채널 리드 수</td><td>P1 채널별(리드 100건 이상)</td><td class="r">2.7~16.3%</td>
           <td><span class="pillx ok">가능</span></td><td>C-1 · C-4</td></tr>
         <tr><td>리드→계약 소요일</td><td>계약일 − 리드 접촉일</td><td>P2 계약 842</td><td class="r">중앙 14일</td>
           <td><span class="pillx ok">가능</span></td><td>—</td></tr>
@@ -327,19 +327,19 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);font-size:15px
 
         <tr class="sec"><td colspan="6">Retention — 지속 (범위 밖 · 크기만 측정)</td></tr>
         <tr><td>M+1 / M+3 판매 유지율</td><td>첫 주문 후 N개월째 판매한 셀러 비율</td><td>관측 확보 활성 셀러</td>
-          <td class="r">63.4% / 54.6%</td><td><span class="pillx ok">가능</span></td><td>범위 밖 ②</td></tr>
+          <td class="r">66.0% / 66.7%</td><td><span class="pillx ok">가능</span></td><td>범위 밖 ②</td></tr>
         <tr><td>M+6 유지율</td><td>동일</td><td>n=30</td><td class="r">26.7%</td>
           <td><span class="pillx no">인용 금지</span></td><td>관측 절단</td></tr>
         <tr><td>초기 품질 → 지속성</td><td>첫 30일 정시율 ↔ 활동 지속일 상관</td><td>셀러 772</td>
           <td class="r">ρ=+0.169</td><td><span class="pillx part">효과 작음</span></td><td>A-5</td></tr>
 
         <tr class="sec"><td colspan="6">Revenue — 거래액</td></tr>
-        <tr><td>셀러당 GMV</td><td>셀러별 GMV의 <b>중앙값</b> (평균 금지 — 파워로 분포)</td><td>P5 품목 40개</td>
+        <tr><td>셀러당 GMV</td><td>월평균 GMV ÷ 월평균 활동 셀러 수</td><td>P5 품목 40개</td>
           <td class="r">품목별 298~2,616</td><td><span class="pillx ok">가능</span></td><td>D-5</td></tr>
         <tr><td><b>셀러 탄력성 β</b></td><td>Δlog(GMV) = β·Δlog(셀러) · 품목·월 고정효과</td><td>품목-월 패널 737</td>
           <td class="r"><b>0.93</b> [0.68, 1.18]</td><td><span class="pillx ok">가능</span></td><td>프로젝트 전제</td></tr>
         <tr><td>증분 GMV 추정</td><td>최근 6개월 GMV × 수요-공급 갭</td><td>P5 품목</td>
-          <td class="r">housewares R$91.8K</td><td><span class="pillx part">거친 근사</span></td><td>D-3 규모 판단</td></tr>
+          <td class="r">housewares R$85.1K</td><td><span class="pillx part">거친 근사</span></td><td>D-3 규모 판단</td></tr>
         <tr><td>회사 매출 / 유치 ROI</td><td>GMV × 수수료율 − 유치 비용</td><td>—</td><td class="r">—</td>
           <td><span class="pillx no">불가</span></td><td>E-4</td></tr>
 
@@ -354,7 +354,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);font-size:15px
           <td class="r">정시 4.33 / 지연 2.75</td><td><span class="pillx ok">가능</span></td><td>A-1 · A-2</td></tr>
         <tr><td>정시율</td><td>실제 도착일 ≤ 예상 도착일 비율 (주문 단위)</td><td>P6 주문</td><td class="r">품목별 85~97%</td>
           <td><span class="pillx ok">가능</span></td><td>A-1 · G2 필터</td></tr>
-        <tr><td>배송 소요일</td><td>도착일 − 주문일의 중앙값</td><td>P6 주문</td><td class="r">동일 주 5.98일 / 타주 12.08일</td>
+        <tr><td>배송 소요일</td><td>도착일 − 주문일의 평균 (housewares)</td><td>P6 주문</td><td class="r">동일 주 5.98일 / 타주 12.08일</td>
           <td><span class="pillx ok">가능</span></td><td>A-3 · A-4</td></tr>
         <tr><td>온보딩 개입 효과</td><td>교육·상품등록 지원 유무별 활성화 차이</td><td>—</td><td class="r">—</td>
           <td><span class="pillx no">불가</span></td><td>E-3 (개입 로그 없음)</td></tr>

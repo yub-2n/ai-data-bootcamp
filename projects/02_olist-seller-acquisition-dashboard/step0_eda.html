@@ -159,7 +159,7 @@ p.lead{font-size:12.5px;color:var(--t2);line-height:1.7;margin-bottom:8px}
         <tr><td>orders</td><td class="r">99,441</td><td>주문 상태·일시(구매/배송/추정도착)</td><td>활성화 판정, 배송 품질(A가지) 산출</td></tr>
         <tr><td>order_items</td><td class="r">112,650</td><td>주문별 상품·셀러·가격</td><td>GMV, 활동 셀러 수, 품목별 갭 계산</td></tr>
         <tr><td>products / translation</td><td class="r">32,951 / 71</td><td>상품-카테고리 매핑(영문 변환 포함)</td><td>품목(D가지) 분해 단위</td></tr>
-        <tr><td>customers / sellers</td><td class="r">96,096 / 3,095</td><td>고유 ID, 소재 주(state)</td><td>신규 고객·셀러 수, 지역(동일주/타주) 분석</td></tr>
+        <tr><td>customers / sellers</td><td class="r">96,096 / 3,095</td><td>고유 고객 수(행은 99,441), 고유 ID, 소재 주(state)</td><td>신규 고객·셀러 수, 지역(동일주/타주) 분석</td></tr>
         <tr><td>order_reviews</td><td class="r">99,224</td><td>평점(1~5)·리뷰 텍스트</td><td>A가지(품질→평점) 종속변수</td></tr>
         <tr class="sec"><td colspan="4">B · 유치 데이터 (Marketing Funnel, 2개 테이블)</td></tr>
         <tr><td>marketing_qualified_leads</td><td class="r">8,000</td><td>마케팅 리드, 유입 채널(origin)</td><td>C가지(채널) 분석, 퍼널 분모</td></tr>
@@ -179,11 +179,11 @@ p.lead{font-size:12.5px;color:var(--t2);line-height:1.7;margin-bottom:8px}
       <span class="m">이 갭을 발견한 것이 EDA의 결과물이고, 이 갭을 메우는 방법이 1~7단계 전체의 주제다</span>
     </div>
     <p class="lead">월별로 "그 달에 첫 주문을 낸 고객 수"와 "그 달에 첫 판매를 낸 셀러 수"를 나란히 세어봤다.
-      2017년 1월부터 2018년 8월까지, 고객은 매달 꾸준히 늘어 누적 <b>8.2배</b> 성장했지만, 신규 셀러는 월 100~200명 사이를 오가며 사실상 제자리(<b>1.03배</b>)였다.</p>
+      2017년 1월부터 2018년 8월까지, 월별 신규 고객은 오르내리면서도 <b>8.2배</b>로 늘었지만, 신규 셀러는 월 76~228명 사이를 오가며 사실상 제자리(<b>1.03배</b>)였다.</p>
     <div class="chartbox"><canvas id="edaSupplyChart"></canvas></div>
     <div class="verdict">
       <div class="h">그래서 뭐 — "셀러 1명이 감당하는 고객 수"가 2배로 나빠졌다</div>
-      <div class="b">2017년 상반기에는 셀러 1명이 고객 <b>19.8명</b>을 맡았는데, 2018년 상반기에는 <b>39.5명</b>을 맡는다 — <b>2.0배 악화</b>.
+      <div class="b">2017년 상반기에는 셀러 1명이 고객 <b>16.4명</b>을 맡았는데, 2018년 상반기에는 <b>42.3명</b>을 맡는다 — <b>2.6배 악화</b>.
         수요가 늘어난다고 공급이 저절로 따라오지 않는다는 것이 데이터로 확인됐고, 이것이 "왜 지금 셀러를 유치해야 하는가"라는
         이 프로젝트 전체 문제의식의 출발점이다. 다음 질문은 자연스럽게 <b>"아무 셀러나 유치해도 되는가, 아니면 골라야 하는가"</b>로
         이어지고, 이는 1단계 가설 트리의 B가지(선별)·D가지(품목)로 구체화된다.</div>
@@ -199,9 +199,9 @@ p.lead{font-size:12.5px;color:var(--t2);line-height:1.7;margin-bottom:8px}
     <div class="wide"><table class="tbl">
       <thead><tr><th>이슈</th><th>규모</th><th>처리 방침</th></tr></thead>
       <tbody>
-        <tr><td>주문 상태 비배송 건</td><td>취소 625 · 배송불가 609 · 미배송 3,024건(배송일 결측 2,965건 포함)</td><td>활성화·배송품질 분석에서는 <b>정상 배송 완료 건만</b> 사용, 상태값 자체는 그대로 보존</td></tr>
+        <tr><td>주문 상태 비배송 건</td><td>취소 625 · 배송불가 609 · 미배송 3,024건(배송일 결측 2,965건 포함)</td><td>배송품질 분석은 <b>정상 배송 완료 건만</b>, 활성화는 모든 주문을 사용, 상태값 자체는 그대로 보존</td></tr>
         <tr><td>상품-카테고리 매핑 결측</td><td>32,951개 상품 중 610개(1.85%)</td><td>해당 상품이 포함된 주문은 품목별(D가지) 분석에서 제외 — 전체 GMV 대비 영향 미미</td></tr>
-        <tr><td>퍼널-판매 연결 범위 한정</td><td>계약 842건 중 전체 판매 셀러와 연결되는 비중 12.3%(380/3,095)</td><td>B·C가지 결론은 <b>퍼널 유입 경로에 한정</b>됨을 6단계 데이터 한계에 명시</td></tr>
+        <tr><td>퍼널-판매 연결 범위 한정</td><td>전체 판매 셀러 3,095명 중 퍼널 계약과 연결되는 비중 12.3%(380/3,095)</td><td>B·C가지 결론은 <b>퍼널 유입 경로에 한정</b>됨을 6단계 데이터 한계에 명시</td></tr>
         <tr><td>셀러 자기신고 항목 결측</td><td>사업 규모 추정치(average_stock 92.2%), 카탈로그 크기(91.8%), 법인 여부(92.5%), GTIN 보유(92.4%)</td><td><b>측정 불가로 판정</b>(1단계 B-4) — 선별 기준에서 제외, 대신 실측 가능한 사업 규모·형태(lead_type/business_type)만 사용</td></tr>
         <tr><td>리뷰 텍스트 결측</td><td>99,224건 중 58.7%가 코멘트 없이 평점만 존재</td><td>정량 분석(평점)에는 영향 없음 — 텍스트 분석은 이번 프로젝트 범위 밖</td></tr>
       </tbody>

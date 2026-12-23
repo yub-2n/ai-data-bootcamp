@@ -339,7 +339,7 @@ footer dl{display:flex;gap:5px}footer dt{color:var(--ink-2)}
       <div class="ctx" id="k-sales-c"></div>
     </div>
     <div class="kpi">
-      <div class="lb">이익률<span class="tip-i" data-tip="이익률 = 이익 합계 ÷ 매출 합계. 행별 이익률의 평균이 아닙니다(왜도 7.6).">?</span></div>
+      <div class="lb">이익률<span class="tip-i" data-tip="이익률 = 이익 합계 ÷ 매출 합계. 행별 이익률의 평균이 아닙니다.">?</span></div>
       <div class="vl" id="k-mar">—</div>
       <div id="k-mar-bullet" data-tip="불릿 그래프 — 막대는 실제 이익률, 세로선은 목표 15%, 배경 3단은 성능 구간입니다. 미달 10% 미만(최저 지역 Central 7.9% 수준) · 주의 10~15% · 양호 15% 이상(최고 지역 West 14.9% 기준). 구간 경계를 살짝 넘어도 양호로 보일 수 있으니 경계값은 위 근거로만 해석해 주세요."></div>
       <div class="ctx" id="k-mar-c"></div>
@@ -350,7 +350,7 @@ footer dl{display:flex;gap:5px}footer dt{color:var(--ink-2)}
       <div class="ctx" id="k-risk-c"></div>
     </div>
     <div class="kpi hero">
-      <div class="lb">회수 가능 이익 (상한)<span class="tip-i" data-tip="할인 20% 초과 구간에서 발생한 손실의 절대값. 그 구간의 손실을 0으로 만들었을 때 되돌아오는 이익의 상한이며, 할인 축소로 인한 매출 이탈은 반영하지 않은 값입니다.">?</span></div>
+      <div class="lb">회수 가능 이익<span class="tip-i" data-tip="할인 20% 초과 구간에서 발생한 손실의 절대값. 그 구간의 손실을 0으로 봤을 때 늘어나는 이익이며, 할인을 줄인 뒤 남는 주문의 이익은 넣지 않았습니다.">?</span></div>
       <div class="vl" id="k-rec">—</div>
       <div class="ctx" id="k-rec-c"></div>
     </div>
@@ -1053,7 +1053,7 @@ const DB={"meta":{"years":[2023,2024,2025,2026],"regions":["Central","East","Sou
         (cap === 0
           ? '할인 <b>0%</b>는 적자율 <b>' + pct(g[lastPos].lossRate, 0) + '</b>인데, ' +
             '<b>' + BINS[firstNeg].k + '</b> 구간은 <b>' + pct(neg.lossRate, 0) + '</b>입니다'
-          : '<b>' + BINS[lastPos].k + '</b> 이하는 적자율 <b>' + pct(g[lastPos].lossRate, 0) +
+          : '<b>' + BINS[lastPos].k + '</b> 할인은 적자율 <b>' + pct(g[lastPos].lossRate, 0) +
             '</b> · <b>' + BINS[firstNeg].k + '</b>은 <b>' + pct(neg.lossRate, 0) + '</b> — ' +
             '완만한 증가가 아니라 계단입니다') + '</dd></div>';
       h += '<div class="f"><dt>영향 범위</dt><dd>상한 이하가 매출의 <b>' + pct(keepShare, 1) +
@@ -1077,7 +1077,7 @@ const DB={"meta":{"years":[2023,2024,2025,2026],"regions":["Central","East","Sou
       h += '<b>주의</b> 이 조건에는 <b>' + gapNames.join(' · ') + '</b> 구간의 주문이 <b>아예 없습니다</b>. ' +
         '그 구간이 괜찮은지는 <b>데이터로 판단할 수 없어</b> 확인된 마지막 흑자 구간을 상한으로 잡았습니다. ';
     }
-    h += '회수액은 <b>상한값</b>입니다 — 할인을 줄이면 그 매출의 일부는 이탈하지만 이탈률을 추정할 근거가 없습니다. ' +
+    h += '회수액은 <b>그 구간의 손실 합계</b>입니다. 할인을 줄인 뒤 주문이 얼마나 남을지는 추정할 근거가 없어 넣지 않았습니다. ' +
       '이 권고는 <b>현재 필터 조건에서만</b> 계산됩니다.</div>';
 
     host.className = 'rec';

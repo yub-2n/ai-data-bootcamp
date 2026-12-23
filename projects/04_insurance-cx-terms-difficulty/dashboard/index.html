@@ -1107,7 +1107,7 @@
 
         <!-- 구역 1-1 우선순위 그림 (보여줄 관계: 상관 → 산점도 + 기준선 2개) -->
         <section id="s11" class="span4" aria-labelledby="s11-h">
-          <div class="card-head"><h2 id="s11-h">주제별 사건: 분쟁은 보험금 지급사유(73건)에 몰렸지만, 인용률은 주제마다 비슷함</h2></div>
+          <div class="card-head"><h2 id="s11-h">주제별 사건: 분쟁은 보험금 지급사유(73건)에 몰렸지만, 주제별 인용률 차이는 확인하지 못함</h2></div>
           <p class="nodata" id="s11-nodata" hidden></p>
           <p class="what" id="s11-what"></p>
           <div id="s11-chart"></div>
@@ -1186,7 +1186,7 @@
 
         <div class="stage-h span4" id="st3" role="heading" aria-level="2">라벨 검증</div>
         <section id="dB" class="span4" aria-labelledby="dB-h">
-          <div class="card-head"><h2 id="dB-h">라벨 검증(골드셋 30건 · AI 교차 검증): 5개 라벨 중 4개가 기준을 넘었고, 약관 모호함만 못 미침</h2></div>
+          <div class="card-head"><h2 id="dB-h">라벨 검증(골드셋 30건 · AI 교차 검증): 기준이 있는 라벨 4개 중 3개가 기준을 채웠고, 약관 모호함만 못 미침</h2></div>
           <p class="gold-def"><b>골드셋</b> = 무작위로 뽑은 30건을 사람이 컴퓨터 값을 가린 채 원문만 읽고 라벨을 붙인 "정답 묶음". 규칙(코드)이 붙인 라벨이 이 정답과 몇 건 같은지로 라벨을 믿을 수 있는지 판단함.</p>
           <p class="what" id="dB-what"></p>
           <div class="tbl-wrap" style="max-height:none" tabindex="0" aria-label="골드 30건 표(가로 스크롤)"><table class="t" aria-label="골드 30건 라벨별 일치">
@@ -1429,7 +1429,7 @@
         <dt>분석 기준</dt>
         <dd id="m-basis"></dd>
         <dt>업데이트</dt>
-        <dd>대시보드 수정일: 2026-11-05 · data.js·advice_data.js 생성: <span id="m-gen"></span> · 통계 결과 판: 2026-11-04(outputs/stats/, 재실행 대조 2026-11-05 docs/보고/재실행_대조_정유빈.md)</dd>
+        <dd>대시보드 수정일: 2026-11-06 · data.js·advice_data.js 생성: <span id="m-gen"></span> · 통계 결과 판: 2026-11-04(outputs/stats/, 재실행 대조 2026-11-05 docs/보고/재실행_대조_정유빈.md)</dd>
         <dt>읽은 결과 파일</dt>
         <dd id="m-files"></dd>
         <dt>숫자의 출처</dt>
@@ -2973,7 +2973,7 @@
     });
     document.getElementById("dB-what").textContent =
       "무엇을 보나: 무작위로 뽑은 골드 30건(팀원C 20건 + 정유빈 10건)에서, 사람이 컴퓨터 값을 가린 채 원문만 보고 정한 라벨과 규칙(case-parser) 라벨이 같은 건수와 카파임. " +
-      "무엇이 보이나: cited·partial·issue_type·explained_duty는 기준을 넘었고, ambiguity는 기준에 못 미쳤음. ambiguity는 주 모형에 들어가지 않으며, 규칙이 적게 세는 쪽으로 놓침.";
+      "무엇이 보이나: cited·issue_type·explained_duty는 기준을 채웠고, ambiguity는 기준에 못 미쳤음. partial은 기준을 정하지 않음. ambiguity는 주 모형에 들어가지 않으며, 규칙이 적게 세는 쪽으로 놓침.";
     document.getElementById("dB-note").textContent =
       "① 원래 값 = 가린 대조 결과를 고치지 않은 값(relabel/결과_A셋_일치.csv의 규칙 행). ② = 불일치 사건을 다시 보고 남긴 기록(PROJECT.md 4-8)이며, 재검토 뒤 골드 값을 고쳐 다시 센 파일은 없어 ①을 최종 값으로 씀. 아래 카드는 relabel/결과_A셋_비교표.csv의 사람 × 규칙 건수를 라벨마다 풀어 쓴 것임. " +
       "ambiguity 미달은 재대조하지 않고 공개하기로 했음(PROJECT.md 4-8, 2026-11-04 팀 결정, 사후). 나눠 본 값: " + (TF.gold_split ? TF.gold_split.text : "미확인") + ". " +

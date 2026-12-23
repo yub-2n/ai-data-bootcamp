@@ -157,7 +157,7 @@ p.lead{font-size:12.5px;color:var(--t2);line-height:1.7;margin-bottom:8px}
       <thead><tr><th></th><th>우리 팀 수치</th><th>협업본 수치</th></tr></thead>
       <tbody>
         <tr><td>소표본(15~20건 미만) 세그먼트 처리</td><td>제외한다 (필터)</td><td>'기타'로 합친다 (병합)</td></tr>
-        <tr><td>실제 검정에 쓰인 건수</td><td>661건 (128건 제외)</td><td>788건 (전량 사용)</td></tr>
+        <tr><td>실제 검정에 쓰인 건수</td><td>661건 (127건 제외)</td><td>788건 (전량 사용)</td></tr>
         <tr><td>세그먼트 수 → 자유도</td><td>15군 → 14</td><td>14군 → 13</td></tr>
         <tr><td>χ² · p-value</td><td>27.368 · p=0.0172</td><td>25.803 · p=0.0181</td></tr>
       </tbody>
@@ -280,7 +280,7 @@ p.lead{font-size:12.5px;color:var(--t2);line-height:1.7;margin-bottom:8px}
     <div class="wide"><table class="tbl">
       <thead><tr><th>특징</th><th class="r">오즈비</th><th>읽는 법</th><th>대응하는 검정</th></tr></thead>
       <tbody>
-        <tr><td>lead_type = online_big</td><td class="r"><b>2.06배</b></td><td>중대형 온라인은 활성화 확률이 2배 높다</td><td>B-1 (V=0.222)</td></tr>
+        <tr><td>lead_type = online_big</td><td class="r"><b>2.06배</b></td><td>중대형 온라인은 활성화 오즈가 높다 (오즈비라서 확률 배수가 아님. 활성화율은 오프라인의 2.4배)</td><td>B-1 (V=0.222)</td></tr>
         <tr><td>business_type = reseller</td><td class="r"><b>1.53배</b></td><td>유통이 제조보다 높다</td><td>B-2 (V=0.145)</td></tr>
         <tr><td>lead_type = offline</td><td class="r"><b>0.46배</b></td><td>오프라인 단독은 절반 이하</td><td>B-1</td></tr>
       </tbody>

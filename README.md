@@ -11,12 +11,12 @@
 | [비 한 번에 놓치는 외지인 매출](projects/05_bigcontest-climate-commerce/)<br>빅콘테스트 · 3인 팀 | 큰비가 오면 관광 상권 매출은 얼마나 줄고, 다시 돌아올까? | 30mm 호우일 춘천 외지인 결제 **−21.5%**, 5일 뒤에도 하루치의 48.3% 미회복(비 한 번에 약 7억 원, 최소 추정). 그래서 30mm 날씨지수 보험 제안 | [보고서 PDF](projects/05_bigcontest-climate-commerce/bigcontest_final_report.pdf)·코드 |
 | [궁·능 관람객 예측과 인력 배치](projects/03_timeseries-forecast-report/)<br>시계열 · 4인 팀 | 관람객을 예측해 인력 배치 비용을 줄일 수 있을까? | Chronos-2 + 운영 정보로 인력 배치 비용 **−42.8%** (백테스트) | [보고서](projects/03_timeseries-forecast-report/timeseries_report_summary.pdf)·[발표 자료](projects/03_timeseries-forecast-report/timeseries_final_presentation.pdf) |
 | [Olist 셀러 유치 전략](projects/02_olist-seller-acquisition-dashboard/)<br>대시보드 · 4인 팀 | 어떤 셀러를 유치해야 실제 판매로 이어질까? | 유통×중대형 온라인 셀러 활성화율 54.9% (평균 44.1%), 같은 계약으로 활성 셀러 **+24.6%** | [▶ 대시보드](https://yub-2n.github.io/work/seller/step7_dashboard.html) |
-| [Olist 배송 지연과 리뷰](projects/01_olist-delivery-review/)<br>ML · 4인 팀 | 배송 지연은 리뷰를 얼마나 깎고, 어디서 생길까? | 지연 시 평균 리뷰 4.29 → **2.57점**, 지연의 81%가 운송사 구간이라 정시율과 운송사 관리를 권고 | 분석 노트북·발표 자료 |
+| [Olist 배송 지연과 리뷰](projects/01_olist-delivery-review/)<br>ML · 4인 팀 | 배송 지연은 리뷰를 얼마나 깎고, 어디서 생길까? | 지연 시 평균 리뷰 4.29 → **2.57점**, 지연 주문은 배송에 걸린 시간의 81%가 운송사 구간이라 정시율과 운송사 관리를 권고 | 분석 노트북·발표 자료 |
 
 ## 개인 과제 하이라이트
 
 - [할인 정책 수익성 대시보드](대시보드/) (Superstore): 할인 20% 초과 구간에서 이익이 적자로 바뀌는 지점을 찾아 할인 상한 20%를 권고 · [▶ 대시보드](https://yub-2n.github.io/work/discount.html)
-- [Amazon 판매 데이터 기반 추천 시스템 설계](amazon_task/) (SQL): 상품 1,465건으로 관점이 다른 추천 로직 5종 설계
+- [Amazon 판매 데이터 기반 추천 시스템 설계](amazon_task/) (SQL): 상품 데이터 1,465행(고유 상품 1,351개)으로 관점이 다른 추천 로직 5종 설계
 - [A/B 테스트 종합 과제](D017_ABtest/): 랜딩 페이지 전환율을 SRM 점검, 카이제곱 검정, 검정력·MDE 순서로 보고 의사결정까지
 
 ## 사용 기술
